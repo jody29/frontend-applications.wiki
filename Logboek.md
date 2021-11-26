@@ -12,24 +12,36 @@ Voor morgen wil ik even aankijken wat er in het college wordt uitgelegd. Hiermee
 
 ## 📅 Dag 2 (23-11-2021)
 ### Wat heb ik gedaan?
+* college over packages, components en elementen gevolgd
+* geprobeerd data te fetchen door middel van een context.provider
 
 ### Waar liep ik tegen aan?
+Het wilde vandaag nog steeds niet lukken met het fetchen van data. Uiteindelijk is het me aan het einde van de avond wel gelukt door middel van de context.provider. Ik importeer de data nu in plaats van dat ik de data fetch.
 
 ### Wat ga ik morgen doen?
+Morgen wil ik de data kunnen presenteren op mijn browser
 
 ## 📅 Dag 3 (24-11-2021)
 ### Wat heb ik gedaan?
+* college over threejs en webgl gevolgd
+* data presenteren in de browser
 
 ### Waar liep ik tegen aan?
+vooral dat het json bestand niet goed wilde renderen. Ook kwam ik erachter dat de data naar null ging op moment dat ik de pagina herlaadde. Dit kwam door de useState. Dit heb ik uiteindelijk aangepast door eerst met een ternary operator te kijken of de het variabel wel data bevat. Er wordt nu dus pas gerenderd op moment dat het variabel iets van data heeft dat toonbaar is, anders staat er "Loading.."
 
 ### Wat ga ik morgen doen?
+Morgen wil ik kijken of ik een geojson bestand kan toevoegen aan mijn project
 
 ## 📅 Dag 4 (25-11-2021)
 ### Wat heb ik gedaan?
+* college gevolgd over routes & states
+* geojson bestand ingeladen
 
 ### Waar liep ik tegen aan?
+Ik liep vandaag eigenlijk nergens tegen aan. Ik had vandaag vooral moeite met motivatie, waardoor er eigenlijk weinig is gedaan.
 
 ### Wat ga ik morgen doen?
+Morgen ga ik proberen met d3 een kaart te renderen.
 
 ## 📅 Dag 5 (26-11-2021)
 ### Wat heb ik gedaan?
