@@ -45,17 +45,25 @@ Morgen ga ik proberen met d3 een kaart te renderen.
 
 ## 📅 Dag 5 (26-11-2021)
 ### Wat heb ik gedaan?
+* GeoJson bestand ingeladen
+* aan wiki gewerkt
 
 ### Waar liep ik tegen aan?
+Ik liep vandaag eigenlijk nergens tegen aan. Het geojson bestand inladen verliep eigenlijk soepel en ging best snel.
 
-### Wat ga ik morgen doen?
+### Wat ga ik volgende week doen?
+Volgende week wil ik er voor zorgen dat de choropletische kaart wordt gerenderd. Ik ga eventueel een tutorial volgen om te kijken hoe ik dit het beste in React kan doen.
 
 ## 📅 Dag 8 (29-11-2021)
 ### Wat heb ik gedaan?
+* college gevolgd over linting en deployen van react app
+* choropletische kaart gerenderd
 
 ### Waar liep ik tegen aan?
+Vandaag liep ik opnieuw nergens tegen aan.
 
 ### Wat ga ik morgen doen?
+Morgen wil ik kijken of ik interactie kan toepassen op mijn choropletische kaart.
 
 ## 📅 Dag 9 (30-11-2021)
 ### Wat heb ik gedaan?
