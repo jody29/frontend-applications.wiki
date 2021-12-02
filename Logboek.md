@@ -67,22 +67,35 @@ Morgen wil ik kijken of ik interactie kan toepassen op mijn choropletische kaart
 
 ## 📅 Dag 9 (30-11-2021)
 ### Wat heb ik gedaan?
+* peer feedback van Bas ontvangen
+* legenda toegevoegd
+* Geprobeerd om een filter toe te voegen
 
 ### Waar liep ik tegen aan?
+Ik probeerde vandaag een filter toe te voegen, maar het lukte me niet om de geselecteerde leeftijd te importeren in een andere file.
 
 ### Wat ga ik morgen doen?
+Morgen ga ik aan een docent vragen hoe ik ervoor kan zorgen dat ik de data kan importeren in een ander bestand
 
 ## 📅 Dag 10 (01-12-2021)
 ### Wat heb ik gedaan?
+* college over performance gevolgd
+* filter toegevoegd
+* visualisatie afgemaakt
 
 ### Waar liep ik tegen aan?
+* Ik liep vandaag nergens tegen aan. Nadat bij een docent was geweest voor mijn probleem ging eigenlijk alles goed en kon ik mijn applicatie afmaken.
 
 ### Wat ga ik morgen doen?
+* Morgen ga ik mijn documentatie in orde maken.
 
 ## 📅 Dag 11 (02-12-2021)
 ### Wat heb ik gedaan?
+* documentatie geschreven
 
 ### Waar liep ik tegen aan?
+Vandaag liep ik nergens tegen aan.
 
 ### Wat ga ik morgen doen?
+Morgen ga ik mijn code en applicatie verantwoorden in een mondeling gesprek.
 
