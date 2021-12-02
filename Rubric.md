@@ -49,21 +49,22 @@
 
 ## Application of subject matter
 ### 1-2
-* ✅ Git and d3 are used
+* ✅ Git and npm are used
 * ✅ The project runs without errors
-* ✅ Data is loaded with d3
+* ✅ Data is loaded
 * ✅ There is a representation of data
 
 ### 3-4
-* ✅ Data is rendered with d3
+* ✅ Views are rendered dynamically from data
 * ✅ Interpreting the representation is easier than interpreting the data itself
 
 ### 5-6
-* ✅ Data is transformed
-* ✅ The data in the visualization is changed using the d3 update pattern to make an interactive representation
+* ✅ Data can be read and changed
+* ✅ Changes to data are reflected in the interface
+* ✅ Changes persist across page reloads
 
 ### 7-8
-* ✅ Representation and use of d3 go beyond an example: there are demonstrable additions like well-chosen interaction methods, animation, multiple chart types, or user input
+* ✅ Views go beyond an example or tutorial: there are demonstrable additions like routing or creating data
 
 ### 9-10
 * ✅ The way the student applies subject matter is more advanced than what they were taught in class.
@@ -71,19 +72,18 @@
 
 ## Understanding
 ### 1-2
-* ✅ There is substantial own code
-* ✅ The student can explain the code that exists
+* ✅ There is substantial own code and the student can explain how the project was created
 
 ### 3-4
 * ✅ The student can explain some parts of their code, how some parts works together, and some technical choices
 
 ### 5-6
-* ✅ The student can explain every part of their code, how everything works together, and why patters are used instead of alternatives.
-* ✅ The project is structured logically.
+* ✅ Student understands how components, state, lifecycle works in their app. The project is structured logically. 
+* ✅ Merits of frameworks can be explained
 
 ### 7-8
 * ✅ The project is complex but can easily be understood.
-* ✅ Alternatives to patterns covered in class was used that were great choices
+* ✅ Student used or wrote code not covered in class that was carefully chosen while weighing alternatives
 
 ### 9-10
 * ❓ The student deeply understands JavaScript and a geeky / nerdy conversation can be held about this
@@ -117,10 +117,10 @@
 ### 5-6
 * ✅ Choices are evaluated and documented
 * ✅ Progress is demonstrated
-* ✅ Work tells a story
+* ✅ Peer feedback requested & given
 
 ### 7-8
-* ❓ Significant progress or iterations are demonstrated
+* ✅ Significant progress or iterations are demonstrated
 * ✅ Storytelling principles are applied
 
 ### 9-10
