@@ -4,6 +4,7 @@
 
 ## 💻 React app
 * [Data inladen](https://github.com/jody29/frontend-applications/wiki/Data-inladen)
+* [Visualisatie](https://github.com/jody29/frontend-applications/wiki/Visualisatie-van-de-data)
 
 ## 📝 Documentatie
 
