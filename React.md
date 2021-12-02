@@ -46,3 +46,6 @@ function Car() {
 }
 ```
 
+**bronnen**
+React Tutorial. (z.d.). W3Schools. Geraadpleegd op 2 december 2021, van https://www.w3schools.com/react/
+
