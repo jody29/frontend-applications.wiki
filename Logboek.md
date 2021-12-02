@@ -1,3 +1,5 @@
+Voor een duidelijk beeld van mijn proces kun je ook mijn commits bekijken: [commits](https://github.com/jody29/frontend-applications/commits/main)
+
 ## 📅 Dag 1 (22-11-2021)
 ### Wat heb ik gedaan?
 * College over React gevolgd
