@@ -12,4 +12,5 @@
 * [Components](https://github.com/jody29/frontend-applications/wiki/Components)
 
 ## 📈 Evaluatie
+* [Evaluatie](https://github.com/jody29/frontend-applications/wiki/Evaluatie)
 * [Rubric](https://github.com/jody29/frontend-applications/wiki/Rubric)
