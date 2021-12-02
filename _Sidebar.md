@@ -2,7 +2,7 @@
 * [Logboek](https://github.com/jody29/frontend-applications/wiki/Logboek)
 
 ## React app
-* [Data inladen](https://github.com/jody29/frontend-applications/wiki/Logboek)
+* [Data inladen](https://github.com/jody29/frontend-applications/wiki/Data-inladen)
 
 ## 📝 Documentatie
 
