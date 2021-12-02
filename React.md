@@ -12,3 +12,14 @@ De core van de framework biedt een virtuele DOM programma en server-side renderi
 ### Usability
 Het gebruiken van React is erg makkelijk als je de basis van javascript onder de knie hebt.
 
+## JSX
+JSX staat voor Javascript XML. JSX zorgt ervoor dat je HTML kan schrijven in React. Het maakt het ook makkelijker om HTML te schrijven en toe te voegen in React. Je bent niet verplicht om JSX te gebruiken, maar het maakt het wel veel makkelijker om React applicaties te schrijven.
+
+JSX is eigenlijk het zelfde als HTML, alleen kun je hier variabelen en functies toevoegen. Dit doe je doormiddel van curly brackets
+
+```js
+const name = 'jody'
+
+return <h1>{name}</h1> // renderd jody
+```
+
