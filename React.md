@@ -23,3 +23,26 @@ const name = 'jody'
 return <h1>{name}</h1> // renderd jody
 ```
 
+## Components
+Wanneer je een React component aanmaak, dan moet de component naam met hoofdletter beginnen.
+
+### Class components
+Een class component moet de `extends React.Component` statement bevatten. Deze statement creëert een afstammeling van React.Component en geeft je component toegang tot de functies van React.Component. Het Component moet ook een `render()` bevatten. Deze methode geeft HTML terug.
+
+```js
+class Car extends React.Component {
+  render() {
+    return <h2>Hi, I am a Car!</h2>
+  }
+}
+```
+
+### Function Component
+Een function component geeft ook HTML terug en gedraagt zich hetzelfde als een Class component, maar een function component kan worden geschreven met veel minder code, zijn veel makkelijker te begrijpen en hebben eigenlijk altijd wel het voorkeur.
+
+```js
+function Car() {
+  return <h2>Hi, I am a Car!</h2>;
+}
+```
+
